@@ -161,7 +161,7 @@ def estimate_time_from_shadow(shadow_length_m, object_height_m, latitude):
 # https://whatsmyname.app — 批量查100+平台
 # https://namechk.com — 常用用户名搜索
 # https://checkuser.org — 跨平台搜索
-# https://usersearch.org
+# https://usersearch.com/
 
 # 手动常见平台
 # 国内: 微信/微博/知乎/B站/抖音/小红书/豆瓣/虎扑/CSDN/论坛
